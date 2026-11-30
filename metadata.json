@@ -1,0 +1,6 @@
+{
+  "name": "Facebote",
+  "description": "A lightweight social news feed app with real-time posts, likes, comments, and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
